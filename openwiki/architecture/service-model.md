@@ -11,16 +11,18 @@ sources:
     resource: repo://README.md
   - id: openwiki-source-a3fd7ec517783a7d5d8842d0
     resource: repo://src/consents-signal.ts
+  - id: openwiki-source-eaae96b81373abab97667f4f
+    resource: repo://src/environments/environment.ts
   - id: openwiki-source-d4189bbeecb62806cb297b5a
     resource: repo://src/main.ts
   - id: openwiki-source-c1d5327fe44e08cda82fcf83
     resource: repo://ulabase.setup.consents.ts
   - id: openwiki-source-34f568b222540eb11aa44859
     resource: repo://ulabase.setup.ts
-generated: { by: "openwiki/0.9.0", at: "2026-11-05T15:27:02.972Z" }
+generated: { by: "openwiki/0.9.0", at: "2026-11-29T16:14:14.919Z" }
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-05T15:27:02.972Z
+    at: 2026-11-29T16:14:14.919Z
 ---
 
 
@@ -142,6 +144,8 @@ The consents setup adds exactly one permission, `userCanPatchOwnConsents`: `PATC
 
 The permission's `mergeRequest` is what makes the server the source of truth for acceptances. It stamps `latestConsents` with the current `TOS_VERSION` / `PP_VERSION` and `acceptedAt: '@now'`, and `$push`es the same entry onto the `consents` history. The client sends an empty `consents` array and states nothing about versions or timestamps — it could otherwise accept terms it was never shown or backdate an acceptance.
 
+The setup's check does not merely confirm that the permission exists: it reads the stored `mergeRequest` and compares the stamped `tos`/`pp` against the current `TOS_VERSION`/`PP_VERSION`. A version bump is therefore reported as outstanding work, and the apply rewrites the permission with the new stamps — leaving the old stamp in place would have the user accept, be recorded at the old version, and stay blocked by a form that said it worked.
+
 ### JWT Claims
 
 JSON Web Tokens (JWT) carry user information and are used for authentication. Which user-document properties appear in the token is the `account-properties-claims` list on the **`auth` feature** (a feature that is always on and configured like any other). This repo's setup never calls an `/auth-config/{srvId}` endpoint: `ulabase.setup.consents.ts` reads and writes that list through `admin.getFeatureConfig(srvId, 'auth')` and `admin.updateFeatureConfig(srvId, 'auth', ...)`, merging rather than replacing so a service may carry claims of its own.
@@ -232,7 +236,7 @@ The service is configured declaratively from two files in this repository. Each 
 3. **Accounts configured to match the app** - Feature toggles from `environment.features`, plus `frontend-url` and `frontend-app-url`
 4. **Google OAuth credentials** (conditional) - Only when the app enables Google sign-in
 5. **Origin allowlist** - Allows the app's origin to call the service
-6. **App points at service** - Writes the service URL into `src/environments/environment.ts` (`apiUrl`), deliberately last
+6. **App points at service** - Writes `VITE_API_URL` into the run's env file (`.env.development` by default, `.env.production` with `ulabase setup --env production`), deliberately last
 
 ### ulabase.setup.consents.ts (Consents Gate Configuration)
 
@@ -240,11 +244,13 @@ Imports the accounts setup and appends the gate's documents (accounts first, `ap
 
 1. **User schema stored** - `userConsentsSchema`, compared canonically so an old copy is replaced
 2. **Users collection validated** - Attaches the schema at `/users/_meta`
-3. **Acceptance permission** - `userCanPatchOwnConsents` with the server-side `mergeRequest`
+3. **Acceptance permission** - `userCanPatchOwnConsents` with the server-side `mergeRequest`; the check compares the stamped `TOS_VERSION`/`PP_VERSION` against the current ones, so a bump is reported as outstanding work and rewritten
 4. **JWT claims** - Adds `latestConsents/tos` and `latestConsents/pp` to `account-properties-claims` on the `auth` feature
 5. **Guards feature installed** - Installs the guards plugin
 6. **Consents gate rule** - `consentsGate`, `status_code: 451`, `on_error: 'allow'`
 7. **App points at service** - Same final step as the base setup
+
+The final step, `appPointsAtService`, is exported from `ulabase.setup.ts` and kept last in both setups on purpose: it writes `VITE_API_URL` into `.env.development` (or `.env.production` with `ulabase setup --env <env>`) only once everything above it is in place, so a half-finished setup leaves the connect-your-service screen rather than a sign-up page that fails.
 
 `TOS_VERSION` and `PP_VERSION` at the top of the consents file are the only place the demanded versions live: both the permission's `mergeRequest` and the guard condition are derived from them. Publishing new terms is editing two strings and re-running the setup. The `Version …` line in `public/terms.html` and `public/privacy.html` is the one place left to keep in step by hand.
 

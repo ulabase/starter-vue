@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-19T23:22:21.842Z",
+  "updatedAt": "2026-11-29T18:34:47.251Z",
   "command": "update",
   "gitHead": "4cbc013f5bb8973473728b449350cdfece4649a5",
   "model": "xiaomi/mimo-v2.6-pro",
-  "status": "complete",
+  "status": "interrupted",
   "language": "en"
 }

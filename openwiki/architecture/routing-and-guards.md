@@ -8,18 +8,22 @@ sources:
     resource: repo://src/App.vue
   - id: openwiki-source-d4189bbeecb62806cb297b5a
     resource: repo://src/main.ts
+  - id: openwiki-source-827d5d84d48395514aefe965
+    resource: repo://src/pages/auth/login/Login.vue
   - id: openwiki-source-9408c4c89f61215fb6824f35
     resource: repo://src/pages/invitations/accept/Accept.vue
   - id: openwiki-source-ee9a644578aeccba70142314
     resource: repo://src/pages/shell/Shell.vue
+  - id: openwiki-source-5af8f4e07cd90baf2827c352
+    resource: repo://src/pages/welcome/Welcome.vue
   - id: openwiki-source-28ff6ab0b2c280a1e7f9575c
     resource: repo://src/routes.ts
   - id: openwiki-source-5a1184d12353a609489e1296
     resource: repo://src/vite-env.d.ts
-generated: { by: "openwiki/0.9.0", at: "2026-11-19T17:45:00.496Z" }
+generated: { by: "openwiki/0.9.0", at: "2026-11-29T16:14:14.919Z" }
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-19T17:45:00.496Z
+    at: 2026-11-29T16:14:14.919Z
 ---
 
 # Routing and Navigation Guards
@@ -30,8 +34,8 @@ This page documents the routing system of the Ulabase Vue starter application, i
 
 The application defines all routes in `src/routes.ts`. Routes are organized into three categories:
 
-1. **Public auth routes** — Login, signup, verification, and password reset pages (guarded with `public`)
-2. **Unguarded routes** — Invitation acceptance (no guard, works for all auth states)
+1. **Public auth routes** — Login, signup, verification, and password reset pages (guarded with `public`; all but login are gated by feature flags)
+2. **Unguarded routes** — The public first page at `/` (and the catch-all, which renders the same page) and invitation acceptance (no guard, works for all auth states)
 3. **Authenticated routes** — Wrapped in the Shell layout with `auth` guard
 
 ### Feature-Flag Gated Routes
@@ -45,6 +49,8 @@ Routes are conditionally included based on feature flags from `src/environments/
 | `passwordReset` | `/auth/forgot-password`, `/auth/reset-password` | `public` |
 | `teamInvitations` | `/auth/activate`, `/invitations/accept` | none |
 
+A flag that is off removes the route *and* the UI that links to it. Welcome shows its Sign up actions only when `emailRegistration || oauthLogin`, and Login links "Forgot password?" / "Create an account" only when the matching flags are on, so no entry point is left pointing at an unregistered path. Home lists the same flags as on/off badges for orientation.
+
 ### Complete Route Map
 
 | Path | Component | Guard | Feature Flag | Description |
@@ -55,13 +61,30 @@ Routes are conditionally included based on feature flags from `src/environments/
 | `/auth/forgot-password` | ForgotPassword.vue | `public` | `passwordReset` | Password reset request |
 | `/auth/reset-password` | ResetPassword.vue | `public` | `passwordReset` | Password reset form |
 | `/auth/activate`, `/invitations/accept` | Accept.vue | **none** | `teamInvitations` | Invitation acceptance: the email links a new user to the first path, an existing one to the second (intentionally unguarded) |
-| `/` | Shell.vue | `auth` | always | App shell with children |
+| `/` | Welcome.vue | **none** | always | Public first page, outside the shell; a signed-in visitor is sent on to `/home` |
+| `/` (Shell frame) | Shell.vue | `auth` | always | Signed-in frame with the children below; no page of its own at `/` |
 | `/home` | Home.vue | `auth` (inherited) | always | Home page |
 | `/teams` | Teams.vue | `auth` (inherited) | always | Team list |
 | `/teams/new` | NewTeam.vue | `auth` (inherited) | always | Create team |
 | `/teams/:id` | TeamDetail.vue | `auth` (inherited) | always | Team detail |
 | `/account` | Account.vue | `auth` (inherited) | always | User account |
-| `/:pathMatch(.*)*` | Home.vue | **none** | always | Catch-all fallback |
+| `/:pathMatch(.*)*` | Welcome.vue | **none** | always | Catch-all renders Welcome |
+
+`/` is registered twice on purpose: the Welcome page first (it takes the exact `/` path), then the Shell frame, which shares `/` but has no index child. Signed-in pages are reached only through the frame's children (`/home`, `/teams`, `/teams/new`, `/teams/:id`, `/account`); a signed-in visitor who lands on Welcome is forwarded to `/home` by the page itself.
+
+```mermaid
+flowchart TD
+  MAP["routes.ts"] --> PUB["Auth pages behind the public guard"]
+  MAP --> INV["/auth/activate and /invitations/accept with no guard"]
+  MAP --> WEL["/ renders Welcome with no guard"]
+  MAP --> SHELL["Shell frame at / behind the auth guard"]
+  MAP --> CATCH["/:pathMatch(.*)* renders Welcome with no guard"]
+  SHELL --> HOME["/home"]
+  SHELL --> TEAMS["/teams and /teams/new and /teams/:id"]
+  SHELL --> ACC["/account"]
+```
+
+*Route map in `src/routes.ts`: public auth pages, unguarded Welcome and invitation pages, and the signed-in Shell subtree.*
 
 ## Lazy Loading
 
@@ -99,8 +122,8 @@ flowchart TD
 The global `beforeEach` guard in `main.ts` reads `to.meta.guard` and dispatches to the appropriate guard from `@ulabase/kit-vue`:
 
 - **`auth` guard** — Redirects unauthenticated users to `/auth/login`; allows authenticated users through
-- **`public` guard** — Redirects authenticated users to `/`; allows unauthenticated users through
-- **No meta** — Route is unguarded (e.g., invitation acceptance, catch-all)
+- **`public` guard** — Redirects an already signed-in user to `/` (where Welcome forwards them on to `/home`); allows unauthenticated users through
+- **No meta** — Route is unguarded (e.g., invitation acceptance, catch-all). The hook falls through with `return true`, so unguarded routes stay unguarded.
 
 The allowed values are declared by the `RouteMeta` augmentation in `src/vite-env.d.ts` (`guard?: 'auth' | 'public'`). Omitting the field is the explicit opt-out used by the invitation routes and the catch-all.
 
@@ -275,10 +298,10 @@ export const routes: RouteRecordRaw[] = [
 The final route handles unmatched paths:
 
 ```typescript
-{ path: '/:pathMatch(.*)*', component: Home }
+{ path: '/:pathMatch(.*)*', component: Welcome }
 ```
 
-This redirects any unknown routes to the home page without a guard. It's important that this route comes last in the array, as Vue Router matches routes in order.
+Unknown URLs render the same public Welcome page used at `/` — not a redirect and not a blank screen — and the route has no guard. It's important that this route comes last in the array, as Vue Router matches routes in order.
 
 ### Consents Gate and Routing
 
@@ -304,12 +327,11 @@ Child routes of the Shell inherit the `auth` guard from their parent. The global
   component: Shell,
   meta: { guard: 'auth' },
   children: [
-    { path: '', component: Home },      // Inherits auth guard
-    { path: 'home', component: Home },  // Inherits auth guard
-    { path: 'teams', component: Teams },// Inherits auth guard
-    { path: 'teams/new', component: NewTeam },// Inherits auth guard
-    { path: 'teams/:id', component: TeamDetail },// Inherits auth guard
-    { path: 'account', component: Account },// Inherits auth guard
+    { path: 'home', component: Home },
+    { path: 'teams', component: Teams },
+    { path: 'teams/new', component: NewTeam },
+    { path: 'teams/:id', component: TeamDetail },
+    { path: 'account', component: Account },
   ],
 }
 ```
