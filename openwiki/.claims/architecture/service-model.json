@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:fea7e52c93bd4c46f8896355898b1248e91232a3dabea33525121974789f35ab",
+  "pageVersion": "sha256:44c2c944db7a4a93be004f43a16b47da254a3ce64e50f4ec5fa78f8fc6ba8284",
   "claims": [
     {
       "id": "claim_812eac3297494651aab3fc2217cda1a0",
@@ -12,11 +12,11 @@
         },
         {
           "resource": "repo://ulabase.setup.consents.ts",
-          "version": "repo-file-v1:sha256:737f3162310e4af08dd99a4668154c2828ac8adea6673d08d9e42aa7941a85b7"
+          "version": "repo-file-v1:sha256:b64c6868c2f570237e1b40b3dc2b689aea43839d527ab0873dfca8ef279ee610"
         },
         {
           "resource": "repo://ulabase.setup.ts",
-          "version": "repo-file-v1:sha256:c19d7a723379ef50525a3357df2772b9827c5975e04176521597a5cd32452b87"
+          "version": "repo-file-v1:sha256:bacdbd8d707590b8dd9af7cd178fdc87c6224e93993bf10f20cb8e3b66e07cff"
         }
       ]
     },
@@ -29,7 +29,7 @@
           "version": "repo-lines-v1:sha256:7cec7886526bd8e4a7cc59879c4bb171e7824604c6ace7b30f242e27bd61ec7b:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjVmYmI2NjI2MTYzYTA5OWE1MDEzODc0MWJmOTNiNjY2MTdlMGJlOTFmMjkwMjIzMGEzNmE4ZDRmNmJiYTI4NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWM0OGNiNzRkNDJlMmZhZjZhYTdjYTUyMWYzNmFiMTg3MjZkZDIwNTQ0MzIxNDRiNWUzM2I3MmYzOGNmOGRjMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2UzM2MyZDA5YjU1MTJmZGUwZjJkYTFjYzM4MDkwMzA5OWUyZDdjNjc1M2JhNzJjNzQ0YjhlNzZkYjE3MzQ4NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTA3ZjEyNThmMTQ4MDAzZmNhM2RhYWQxYmMyN2NkYmE1MmQ1ZTZiMzljNGNlY2QzMzEyZWE0NDUxN2JhMzkzZCJ9"
         },
         {
-          "resource": "repo://ulabase.setup.ts#L111-L159",
+          "resource": "repo://ulabase.setup.ts#L124-L172",
           "version": "repo-lines-v1:sha256:4a8f94459c7ce0f36cc2dbd1487ad8aea40f10748b2769cec8b60f20db269108:eyJzZWxlY3RlZExpbmVDb3VudCI6NDksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRmYTZmZDZhNzkwYzg0Nzc4ZjU3NGJhNDFjNDM0YjE4NzA5Zjk1ZmY1M2RkNTE1YjQyZmVkNGUyOWQyM2IwOTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyZTZmY2RkNGQ3Mjc0ODdlOGI4ZDdhNDM3N2YwNjJjZDFiY2U1OTQ0NGQ2ZDczYWE4OGNhNTg0OGY5NGI0ZTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEzODNhYzE5OThhZDg4Mjg4NDVjNzBlZGZmOWQyNWZjYzc4OTU3ZjU1MzBhNzk4MzhkNTE4NGExZTE3MGZlNDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE1YThjNmExNzVkOTQ0OThiMTZjZDFiNWMyMTZjOTJiODlkN2YyZjE5MDEyYTI3OTdjYTg4YWY3MzNkOGJmNTUifQ"
         },
         {
@@ -57,12 +57,12 @@
       "statement": "Access Control Lists (ACL) define what operations users can perform. The service enforces these permissions server-side for authentication endpoints (public access), user endpoints (protected by permissions), and data endpoints (protected by collection-specific permissions).",
       "evidence": [
         {
-          "resource": "repo://NOTES.md#L131-L136",
+          "resource": "repo://NOTES.md#L133-L138",
           "version": "repo-lines-v1:sha256:d01767fa28ebfd79c69d12e11ce505415b941bbcee4f82db01a176db0cd3ea7c:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ3YjJhNWU0ZDFkYzhkMmRkZTg1ZTc1NzJiZjZiMDcyNjIzNmUzMzRjNmM0MTc5MDAyY2QwNDM0ZThmMmFlZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTE5YzU2OTQ0MDQ4NmQ1NTNlZTYzNTExMDEyMWYwN2QwZGNjZjJhNzk5YWU0NTA5N2U2NzIyYjY3Y2U0NjQ2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2M1OTZmNjMzM2VjNzRjNjA1ZTBhNjE5ODJhMmUzYTk2MDIwYjkyYWE3YjUwYzBiZGVhYjhlOGVhNzMyNmE3MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWM4NmIzZDI5YTgwYzE1YTExOWRjNWRjOTJjZGY0NGNhYTk5ZGE2NDVkZTRiZjY2YmE4NzBjYjdmZmY0MGZiZSJ9"
         },
         {
-          "resource": "repo://ulabase.setup.consents.ts#L220-L249",
-          "version": "repo-lines-v1:sha256:56499f2d0ad5eed28fb40c71ad06fe70a7a4e81e66811d8d67d473627ab1b050:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzNWM2MjE2YjNjYmQ1NDZkM2I2OTFhN2NiMjExNjZjZDA0Yzc5OTlmZGI1MzY5OWUwZGI3ODYwNjc0NDgwNWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyZTZmY2RkNGQ3Mjc0ODdlOGI4ZDdhNDM3N2YwNjJjZDFiY2U1OTQ0NGQ2ZDczYWE4OGNhNTg0OGY5NGI0ZTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc0NDliNTZkYWQ2OTczMWRlYWFhMzc3NDFiYWUzNWM1NWVlMjY5YWI0ZWI4ZTRhZDM1ODQ4YTYwNWFkYTViNjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE4MGNkYWU4ZjEwZmY5MzFhMTg2NjYyODJhZTBkZTliOTQwZGYzZTQ0NDYyYTBjOWI1Y2Q2YjIwZTU3MzVkN2YifQ"
+          "resource": "repo://ulabase.setup.consents.ts#L220-L263",
+          "version": "repo-lines-v1:sha256:54e6811623bfa3c864f49d02d2ca6f593e93446c36abfc88dd569bb866fd3cd8:eyJzZWxlY3RlZExpbmVDb3VudCI6NDQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzNWM2MjE2YjNjYmQ1NDZkM2I2OTFhN2NiMjExNjZjZDA0Yzc5OTlmZGI1MzY5OWUwZGI3ODYwNjc0NDgwNWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyZTZmY2RkNGQ3Mjc0ODdlOGI4ZDdhNDM3N2YwNjJjZDFiY2U1OTQ0NGQ2ZDczYWE4OGNhNTg0OGY5NGI0ZTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc0NDliNTZkYWQ2OTczMWRlYWFhMzc3NDFiYWUzNWM1NWVlMjY5YWI0ZWI4ZTRhZDM1ODQ4YTYwNWFkYTViNjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE4MGNkYWU4ZjEwZmY5MzFhMTg2NjYyODJhZTBkZTliOTQwZGYzZTQ0NDYyYTBjOWI1Y2Q2YjIwZTU3MzVkN2YifQ"
         }
       ]
     },
@@ -75,7 +75,7 @@
           "version": "repo-lines-v1:sha256:4bb93358150cc115e30752b7ebea212679a6225d930d21c0222f812c6f849702:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGJiOTMzNTgxNTBjYzExNWUzMDc1MmI3ZWJlYTIxMjY3OWE2MjI1ZDkzMGQyMWMwMjIyZjgxMmM2Zjg0OTcwMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGJiOTMzNTgxNTBjYzExNWUzMDc1MmI3ZWJlYTIxMjY3OWE2MjI1ZDkzMGQyMWMwMjIyZjgxMmM2Zjg0OTcwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjc4ZmI2Y2U3NGEyMmU5MTJkZmE1ZjQ0ZGY3ZGJiOTRiN2IyOWZhNmJhZGYyZGI4NmM2NmNmM2U5NGQwOWI1NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzI2MTM4N2NiZTA5ZGFiN2Q1ZTNiNjY4ODcxOWNiYTdhN2FkNzllNTFhZmRiZGIzNGQ2YWMzOWNkZmRkMDQ0YSJ9"
         },
         {
-          "resource": "repo://ulabase.setup.consents.ts#L251-L278",
+          "resource": "repo://ulabase.setup.consents.ts#L265-L292",
           "version": "repo-lines-v1:sha256:9da31f401dee8336daecb0123438b43cc6039b4debbf3ebf9747986f90f42491:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyMzBhYjg1ZDg0ZDViNzI1N2RhMDQzYmFhMzIxZDQ2ZDYxZTM2MmVlMDA5MWM2NDVlMjExZmNkMDUwMjJiZWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwNjhlZWE2Y2RiYTU2MWIzZDNkNmU1ZWUxNGUzNTA1OTA3NTY1M2VmYzczNTY0ODE3NTJlM2ZlMzEzM2RiYjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc0NDliNTZkYWQ2OTczMWRlYWFhMzc3NDFiYWUzNWM1NWVlMjY5YWI0ZWI4ZTRhZDM1ODQ4YTYwNWFkYTViNjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVmZjA4YjUzZGJiNWUzN2MzNTIxMDllODQzOGQxMmYyNzVmNWYwYTJkZjZiZWVhMWExYjYyNDYyNDI1N2ZiYzIifQ"
         }
       ]
@@ -93,7 +93,7 @@
           "version": "repo-lines-v1:sha256:152607e653da37f5f18e11d56b3e53c87e63a611c2dfc3bc59005995c4e38be8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5NTQ3N2VkYWI3MTU2NTFlZjNmZDBhOGE1ZjgzYzYwMTM1YTIwYjNhMmI3N2MxYTc5N2EwZjZjODM1MmFkYjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2ZjVhODU2NTdiOGU4NTQwZjZmNWYyZWM3YjY2YjY2YWNiNzc3ZmJlNjQyY2E5M2I5N2QyNWU4NjBlZDM4YjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhmNjI4MGZjMDFmYzc1OWFhZGY4ODgwY2RmM2E4M2Q1YmIxYzZkNmNiYTJkNjdiZWEzOTRlZDUyMDI1ZWEzZWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1MTM5YmE0ZDJjMmQ3MDhiZGE0MTA5ZmU3OGM2MWI0NjI3ZmExYTgxNTY1NGQxNmQzMTg0YmQxN2U0ZTRmODkifQ"
         },
         {
-          "resource": "repo://ulabase.setup.consents.ts#L282-L317",
+          "resource": "repo://ulabase.setup.consents.ts#L296-L331",
           "version": "repo-lines-v1:sha256:61bb3204eef5b835755b0b6f6ddeb8cd77fc51636fd8e642903f24bd6671900f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyNmE0MTQ1MmIwMTVkNzk5Y2ExMDkwNTI5YWQwYTI2MTk1MjcwZDFlOTdiMjMwZDY5N2E3NGNjMzEzYzZhNDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyZTZmY2RkNGQ3Mjc0ODdlOGI4ZDdhNDM3N2YwNjJjZDFiY2U1OTQ0NGQ2ZDczYWE4OGNhNTg0OGY5NGI0ZTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVmZjA4YjUzZGJiNWUzN2MzNTIxMDllODQzOGQxMmYyNzVmNWYwYTJkZjZiZWVhMWExYjYyNDYyNDI1N2ZiYzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVmNGEzZmFmOWFiNTRmOThiZDAxYmUwNjEzMDkyZWMzZmYyNTA5ZTkxMmFiOGQwNzVhNzdlY2MxZTY5NTA4ZjMifQ"
         }
       ]
@@ -103,7 +103,7 @@
       "statement": "Runtime traffic uses /auth/* authentication endpoints and the /token endpoint for JWT refresh and renewal, plus /users/me and /users/{userId} for the current user; the consents setup additionally reads /users/_meta and writes /schemas/{id}. Service feature configuration — including JWT account-properties-claims — goes through the CLI admin API against features such as accounts, branding, auth, and guards, not an /auth-config/{srvId} REST endpoint.",
       "evidence": [
         {
-          "resource": "repo://NOTES.md#L108-L110",
+          "resource": "repo://NOTES.md#L110-L112",
           "version": "repo-lines-v1:sha256:3a54776c341428d46ecac4cb99e70414e3b63392882f43f4aefb5dc9790d3b21:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2VjNjg3ZDg2MzZiZTc2ZWIyZDQyMDgzNGEzZWNiMWM0YTNlNmYzNGI1MzhkYjFmZGZmMTc1YTVlZDA4YzM4MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWY1MWI2MjI2MWRiOGU0ODYxYjE4YzhmNGIzYzdlOTAyN2U4ZDhkMWNkNTNkYWUyYTg1Y2NhY2I0OGIxYjI1YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2VkODc0ZmRhZTBkMWEwN2NkYTllNzFkNTMzZGViOTQ0ZTg0NTQzNDRlOTdlODU5M2RjZDllNmI4ZWMwYWYxZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDAyMmU3YWY0NzFhZmIxMDFjMTE3NzljOGRkOWUzNjFiMmY1NTk1NGYxY2U4MDBmN2NkMmU3ZTEyNmQ0Mzc1NCJ9"
         },
         {
@@ -111,7 +111,7 @@
           "version": "repo-lines-v1:sha256:011df20895aa7215c6e4221d9707e4ae801a02e624683d356fa714ea71175780:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEyOTZmNzM2OWQ2NGU0MTFlNzE0ZDk1ZGY5MWE4NGU2ZDI0ZjhmNDQzYTJjYzM5OWZhZjdjMTk3NmEyMWI3ZjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyZTZmY2RkNGQ3Mjc0ODdlOGI4ZDdhNDM3N2YwNjJjZDFiY2U1OTQ0NGQ2ZDczYWE4OGNhNTg0OGY5NGI0ZTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4ZDYxMTY5MGRkNmY2YzViMjQyNmFlYTFlMGMyNmYyNGExZDFlZjAyZjAwMzYwNmI2NDkyMDg0NTdlZWFiOWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZmODRhZDEwNmUwNjUyYzM4Mjc0YWNjYTNiNzAwYjA3NDBmNTk4Yzk4NjA4ZDY3MzlmZDliODVmYTdmNTU4ZGMifQ"
         },
         {
-          "resource": "repo://ulabase.setup.consents.ts#L251-L278",
+          "resource": "repo://ulabase.setup.consents.ts#L265-L292",
           "version": "repo-lines-v1:sha256:9da31f401dee8336daecb0123438b43cc6039b4debbf3ebf9747986f90f42491:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyMzBhYjg1ZDg0ZDViNzI1N2RhMDQzYmFhMzIxZDQ2ZDYxZTM2MmVlMDA5MWM2NDVlMjExZmNkMDUwMjJiZWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwNjhlZWE2Y2RiYTU2MWIzZDNkNmU1ZWUxNGUzNTA1OTA3NTY1M2VmYzczNTY0ODE3NTJlM2ZlMzEzM2RiYjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc0NDliNTZkYWQ2OTczMWRlYWFhMzc3NDFiYWUzNWM1NWVlMjY5YWI0ZWI4ZTRhZDM1ODQ4YTYwNWFkYTViNjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVmZjA4YjUzZGJiNWUzN2MzNTIxMDllODQzOGQxMmYyNzVmNWYwYTJkZjZiZWVhMWExYjYyNDYyNDI1N2ZiYzIifQ"
         }
       ]
@@ -121,11 +121,11 @@
       "statement": "The Vue application reacts to HTTP status codes rather than enforcing rules. Status codes 401 (logged out), 403 (not authorized), 404 (not found), 409 (conflict), and 451 (blocked by consents gate) trigger specific client-side actions.",
       "evidence": [
         {
-          "resource": "repo://NOTES.md#L131-L136",
+          "resource": "repo://NOTES.md#L133-L138",
           "version": "repo-lines-v1:sha256:d01767fa28ebfd79c69d12e11ce505415b941bbcee4f82db01a176db0cd3ea7c:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ3YjJhNWU0ZDFkYzhkMmRkZTg1ZTc1NzJiZjZiMDcyNjIzNmUzMzRjNmM0MTc5MDAyY2QwNDM0ZThmMmFlZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTE5YzU2OTQ0MDQ4NmQ1NTNlZTYzNTExMDEyMWYwN2QwZGNjZjJhNzk5YWU0NTA5N2U2NzIyYjY3Y2U0NjQ2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2M1OTZmNjMzM2VjNzRjNjA1ZTBhNjE5ODJhMmUzYTk2MDIwYjkyYWE3YjUwYzBiZGVhYjhlOGVhNzMyNmE3MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWM4NmIzZDI5YTgwYzE1YTExOWRjNWRjOTJjZGY0NGNhYTk5ZGE2NDVkZTRiZjY2YmE4NzBjYjdmZmY0MGZiZSJ9"
         },
         {
-          "resource": "repo://README.md#L103-L104",
+          "resource": "repo://README.md#L135-L136",
           "version": "repo-lines-v1:sha256:f74c1dae2bad53a9c38fce8bfecdcfa5335316af550091aaa79b3f4624d6bc26:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWViMzkwZDdhYWNiMzAwYWI5NGMxZjBkMzI1MWVjNjdiOWQ1MDc0Njg0NmY0NTI2Y2NkNDI0N2VmMzQ5NWI1ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTNiNDQ4N2U3M2ZkNTE0MmVlYTYwNWNiOWMzODM3MzZkMmUzYjNiM2NiZjQyZjNiYTNlNTFlOGQ2ODJkN2I0NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDI5Njk0NDhkNjczZGRmOGJjYzQyYTUyMDc2MmFmOWMwYTJkYjVmNzM3ODZiZDBlN2U5MjQxYTg4OGMxMzQ2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjI1NjM5ZTYxZTNkYWE2ZWFiMDg5Y2VjY2ZiNzg0NzFhNDk0NWE4Yjk1M2M4MzMxNGJlZWE1ZGM1OGY2NWQ0MyJ9"
         },
         {
@@ -153,7 +153,7 @@
       "statement": "Key architectural principles include server-side enforcement (all business rules happen on the service), client-side reaction (Vue app only reacts to HTTP status codes), declarative configuration (service configured from setup files), single source of truth (feature flags drive both client and server), idempotent setup (multiple runs produce same result), and no server code in repository (only client-side Vue code and setup files).",
       "evidence": [
         {
-          "resource": "repo://NOTES.md#L131-L136",
+          "resource": "repo://NOTES.md#L133-L138",
           "version": "repo-lines-v1:sha256:d01767fa28ebfd79c69d12e11ce505415b941bbcee4f82db01a176db0cd3ea7c:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ3YjJhNWU0ZDFkYzhkMmRkZTg1ZTc1NzJiZjZiMDcyNjIzNmUzMzRjNmM0MTc5MDAyY2QwNDM0ZThmMmFlZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTE5YzU2OTQ0MDQ4NmQ1NTNlZTYzNTExMDEyMWYwN2QwZGNjZjJhNzk5YWU0NTA5N2U2NzIyYjY3Y2U0NjQ2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2M1OTZmNjMzM2VjNzRjNjA1ZTBhNjE5ODJhMmUzYTk2MDIwYjkyYWE3YjUwYzBiZGVhYjhlOGVhNzMyNmE3MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWM4NmIzZDI5YTgwYzE1YTExOWRjNWRjOTJjZGY0NGNhYTk5ZGE2NDVkZTRiZjY2YmE4NzBjYjdmZmY0MGZiZSJ9"
         },
         {
@@ -171,7 +171,7 @@
       "statement": "The app name shown on the sign-in page and in every service-sent email lives in the Branding feature's name field on the service, not in the app bundle: ulabase.setup.ts writes APP_NAME there via getFeatureConfig/updateFeatureConfig, merging with the current branding document so a color and logo already set in the console survive.",
       "evidence": [
         {
-          "resource": "repo://ulabase.setup.ts#L120-L128",
+          "resource": "repo://ulabase.setup.ts#L133-L141",
           "version": "repo-lines-v1:sha256:81560a63f13d0710002ca3a4b27357414b50d730b7a092d3f3c0b592fb73678b:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjIyMTMwMTdkYjMwNTJkM2Q2YjQ3MWU3YmE5ODQyOGM3YzUzMzUyZGQ2OTI1MTMwNzljZjdhYTQ2M2IzZDMyYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmZkNTNmYjRiZDEyNDM2N2Y5MGM3ZTdkNTUyMzJjNTdmYWFjZDg5MWFmOWU0NDkwYTgwNTc5MDY4Zjk1OTA4MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDRiOTc4ZDBhNDA2YzVjYjljMGFhZGUxMmVjYzNhYjRjZmZjM2EzOTJlNDEzYjFjMDljYjQxNzFmMzViZDE1YyJ9"
         },
         {
@@ -192,11 +192,11 @@
     },
     {
       "id": "claim_bb86053c616e4ae1be67175a398733ea",
-      "statement": "userCanPatchOwnConsents is the only authorization for PATCH /users/{userId} of consents: it is scoped to the caller's own user id and to the consents field via bson-request-whitelist, and its mergeRequest stamps latestConsents with the current TOS_VERSION/PP_VERSION and $pushes the same entry onto the consents history server-side. The client states no versions or timestamps; without this permission the acceptance is a 403 and the guards rule never sees the request.",
+      "statement": "userCanPatchOwnConsents is the only authorization for PATCH /users/{userId} of consents: it is scoped to the caller's own user id and to the consents field via bson-request-whitelist, and its mergeRequest stamps latestConsents with the current TOS_VERSION/PP_VERSION and $pushes the same entry onto the consents history server-side. The client states no versions or timestamps; without this permission the acceptance is a 403 and the guards rule never sees the request. The setup's check compares the stamped tos/pp values against the current TOS_VERSION/PP_VERSION rather than only confirming existence, so a version bump is reported as outstanding work and the apply rewrites the permission with the new stamps.",
       "evidence": [
         {
-          "resource": "repo://ulabase.setup.consents.ts#L220-L248",
-          "version": "repo-lines-v1:sha256:d691885900551d601f5fe1163ab4cf3a3794f941d8ea4050d1ed2ae1e06c83e4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzNWM2MjE2YjNjYmQ1NDZkM2I2OTFhN2NiMjExNjZjZDA0Yzc5OTlmZGI1MzY5OWUwZGI3ODYwNjc0NDgwNWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2NzdkMmYwMzFlOThiNWU5MTFjNWFkNGZiOWIyMTg2YTkzMjUyMmU4ZjQ2ZWU0MGJhYmZhZTNkYTAwZmMxMjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc0NDliNTZkYWQ2OTczMWRlYWFhMzc3NDFiYWUzNWM1NWVlMjY5YWI0ZWI4ZTRhZDM1ODQ4YTYwNWFkYTViNjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMyMTIzNzI5N2Y0ZjQ0MGE2NWVjN2EyN2Y1YTBiYWUyYzMyMTRhN2U4MWIwNzFhMTRlNjZiMTBhYjMxMzljNjkifQ"
+          "resource": "repo://ulabase.setup.consents.ts#L220-L264",
+          "version": "repo-lines-v1:sha256:0a856eac57d25b566bd18bd3c8f3ed0d5e45e068a2da45ec3684f690403247e4:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzNWM2MjE2YjNjYmQ1NDZkM2I2OTFhN2NiMjExNjZjZDA0Yzc5OTlmZGI1MzY5OWUwZGI3ODYwNjc0NDgwNWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc0NDliNTZkYWQ2OTczMWRlYWFhMzc3NDFiYWUzNWM1NWVlMjY5YWI0ZWI4ZTRhZDM1ODQ4YTYwNWFkYTViNjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNjOGQwYjg3NWQwZjgyOGE0MzU0ZGJkYTk3NWUxNTg1MWI4ZDExYTRiOGUzMjE3NDZiYjYzMzM4MDlmNWVjYjUifQ"
         },
         {
           "resource": "repo://ulabase.setup.consents.ts#L62-L63",
@@ -213,7 +213,7 @@
           "version": "repo-lines-v1:sha256:8143dba70bb12cfe0653808865cd5ee1c3e44a20c90ecbf7422957cb518dab0c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZjIyY2YwNzMyNTkyYzI0NzE0MWNiZTYxZWZhMTEwMTI2MTJmNWEzMTIyYjlhZjliYmFmNTJmNTcyNGQxOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2ZjVhODU2NTdiOGU4NTQwZjZmNWYyZWM3YjY2YjY2YWNiNzc3ZmJlNjQyY2E5M2I5N2QyNWU4NjBlZDM4YjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJhMzhlZTljYzczYzlmMWYyYzhmOGM1NmQwMGJkMDBkZTViMDczNjlmMTJlMDgwYWJiZDc5YzhjNDM3NTZjMTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1MTM5YmE0ZDJjMmQ3MDhiZGE0MTA5ZmU3OGM2MWI0NjI3ZmExYTgxNTY1NGQxNmQzMTg0YmQxN2U0ZTRmODkifQ"
         },
         {
-          "resource": "repo://ulabase.setup.consents.ts#L285-L313",
+          "resource": "repo://ulabase.setup.consents.ts#L299-L327",
           "version": "repo-lines-v1:sha256:9a26db9fa9079d7b8ed9497a318fe1bc8ee5e13a91845159263843a88445893f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhNzliNWI1ZGQ2ZTdjYzcxODY5ZDE5MTdiODYwNWRiMDVhMjVlYTJjYzA2NjVkZjUyNTZmMWNhMmM2ZjNhYzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxMWUxZWQ4MGQyYTI1NDZkMDg5YTY2YjI2NDE1ZDBhMmM1ZTljYmI5MDg2NmZlZWZhMzJkNWNmZTljNjU3OTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI1NTkxMWU0NDViYjk4NjFkYWYyMDIyMDY5NTA2NzkyMmViYjRmOTRhOTMzMzI2YjJmMTZlOTc0ZjFkM2U4NTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE2YTk4NTI0MjFmNTE4ZmNiYWQyNzY2YzJlNTU4NjllNGYyOWQ3MTg2M2Y3OTE2MzhhYjIyYTIzOTcwMTJkYWYifQ"
         }
       ]
@@ -223,7 +223,7 @@
       "statement": "TOS_VERSION and PP_VERSION at the top of ulabase.setup.consents.ts are the only place the demanded legal-document versions live: both the acceptance permission's mergeRequest and the guard condition derive from them, so publishing new terms is editing two strings and re-running setup. The Version line in public/terms.html and public/privacy.html remains the one place kept in step by hand.",
       "evidence": [
         {
-          "resource": "repo://NOTES.md#L208-L212",
+          "resource": "repo://NOTES.md#L210-L214",
           "version": "repo-lines-v1:sha256:e8db9024c93ed9dd2e13709908b23726161163ebdbd06e3e1d659f6a9e15811d:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTgzMGMxNWFhYzMyM2NkZGQ4YmNhMDkyYzUzZmE0NjNjYmZlNmFhZWVhYmJlNDYwYTEyN2RlYWJkNmNjODZmZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODAwZTQ1YjgyYTRmYmMwYWI3OGYzMWZhNWFjODY3NDEyNjgyYjMxYzRmYjhjMzdkNWM3MmQ4ODAyZjgzMDAxMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjk2YTcwMTZjMjBiYjcxNzQ1OThkN2E1YWJlM2I4ZGUwMWZmYWZkYjMzNjk0Zjg4ZjUxYzJjZTVkMDcwMzMzYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjMxZjZhYzc1YWY4ZjBmYzkzMDM2OWIxYzMwZDc1ZWQyZDhmMzYyYTRiNTVlYzA4YjVkZWU4Y2VmOGIzZTcwOSJ9"
         },
         {
@@ -234,15 +234,19 @@
     },
     {
       "id": "claim_7ebce4cb79384d1cb5cdd200f4a750f2",
-      "statement": "The setup's final step writes the service URL into src/environments/environment.ts (apiUrl) and is deliberately kept last, including when the consents setup extends the base setup, so a partially applied setup leaves the connect-your-service screen rather than a sign-up page that fails.",
+      "statement": "The setup's final step (appPointsAtService, exported from ulabase.setup.ts) writes VITE_API_URL into the run's env file — .env.development by default, or .env.production with ulabase setup --env production — and is deliberately kept last in both the base and consents setups, so a half-finished setup leaves the connect-your-service screen rather than a sign-up page that fails. src/environments/environment.ts reads VITE_API_URL from whichever env file Vite loads for the current mode.",
       "evidence": [
         {
-          "resource": "repo://ulabase.setup.consents.ts#L318-L321",
-          "version": "repo-lines-v1:sha256:2490611f92f734ab9317552df275721c50a68d699c505d2a6490f722febc9863:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTVlMjZjZDkyMzY2ZjYwZDhlZDkyZDAyMzlmMDdmZWY3NGNhYzE0YWE2OWFkZGY5YzJjYzBkMTFlYjAwYTQ2MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzAxYjU0NWEwZGIxM2RiOTI3N2I3MzBlYTU1MDNhNTZlNjAzMDUzNWQxMjhlZmZkMzJjNjI2Mzc4MTgwYjAzMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+          "resource": "repo://src/environments/environment.ts#L8-L13",
+          "version": "repo-lines-v1:sha256:2c744bfa4bd5cbd02c4d7b02b3d5ed6dc6def67b6c338d4b2ece230b163d4fff:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2UzODBlZTM0YzQ3NTg4NzE4YzUzNGYyNWVlZjRiOTRmODhiYjliYzE4MTJmNjQyNGY5NGY5Mzk0NWFiOWZjNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjRjNjE5ZmZkNmI5MjFjNTI3OTExZWRlMTQ3MWM5MTQ5YTFkZTg2NTUzNDE4NWIwOWY2Nzg1MGRjMzMwZDU2MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWVkMDc1OTRhM2MyYzdhM2Q2MTJiODRiODJlNWQyMTRlMmQzYmZiNzNiZTBmY2JjOWIzYWMxNGFjMWQ2NDBhYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjY4NGRhMTI4Y2FmNzhmYmUzYTNjZjc2ODI4OGY0N2U0Yjk1ZmE2MGYyODZlNDE4MDBiNWQ5Y2QxNzU5NzQzOCJ9"
         },
         {
-          "resource": "repo://ulabase.setup.ts#L85-L108",
-          "version": "repo-lines-v1:sha256:b1b096ee25f200326fc3de256edef19e48d80993fd2110e0ee179917a233c5ae:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3MmE0MjkzODJiMmUxNDcxOGUwZTM3YjA1NzBhOGExNzAyOTkxZmNkODQ5OGNkODQwNjBhOGJmNGYwNTAxN2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkNWNkMmZiNGYzZGY4ODQ1MTUyNTViMzk1MjNmMmY4YjU0NzJiZWVhOWY1NjZmZmNhMjA0ZGI4MDI1NjEwNDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE4MDU5NGEwZTgxM2E4MDY0MWU4NjNhNTUwYzAwODY1ZmY0ZmYxYTYwYTgzNWE1ODVhZWRkNmEyYTk0OTQ4ZWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMyYjQ5ZDI0MTgyZDUyYmUxMjJlODdlOTAxOGFkMTZjNzAzNGY0NzNlMWFiNzMzNWZmZmYzZmU0ZDA1ZWQxNDcifQ"
+          "resource": "repo://ulabase.setup.consents.ts#L332-L334",
+          "version": "repo-lines-v1:sha256:ef4a3faf9ab54f98bd01be0613092ec3ff2509e912ab8d075a77ecc1e69508f3:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTZhMzE4YTIwMGQ3NzdmMDJhMDZlZGVjZGRiYmU2ZTFlMDcxZjNkMTJjMThlNmY4ZDNhZmEyODFlYTc5NTE2ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzAxYjU0NWEwZGIxM2RiOTI3N2I3MzBlYTU1MDNhNTZlNjAzMDUzNWQxMjhlZmZkMzJjNjI2Mzc4MTgwYjAzMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTVlMjZjZDkyMzY2ZjYwZDhlZDkyZDAyMzlmMDdmZWY3NGNhYzE0YWE2OWFkZGY5YzJjYzBkMTFlYjAwYTQ2MyJ9"
+        },
+        {
+          "resource": "repo://ulabase.setup.ts#L83-L122",
+          "version": "repo-lines-v1:sha256:aa09018643e646c855e4e9caa9b98fe455779ea26609551e8282edfb63ae7095:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4Mzg3MjFjMGIzY2ViZGFmNmZlY2QxNGJjOTk3MjRjYzBiOWY3ZGY2NDIxMDRhMDgyZmJhYjdmNTdlMjMxODAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2ZjViNDBiMTU4NDU3ZDE3ODY0ZjIxNzkwNzg2ZGQ1YTJlY2RiNjRiNjZhNjUxZjc4OGQ0ZTI1Y2QzMzAzZDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlZWNhOWFmY2U1ZjIwMzVkOTdjYjgwNGEwNjI4MmE0YTEyMjM5ZWM1YTI0YWJiNmFlZmVlNzAzZTQ4YjhjODIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdiMzE4ZTU1NGJhY2Y1NDU0ZjQ3MTAzYjNiMjA5N2ViYzE4MzgxMDhjN2JlOGJjOWY0YTZiYjk2M2Y4MmZhZjgifQ"
         }
       ]
     },
@@ -251,7 +255,7 @@
       "statement": "The browser calls the Ulabase service directly, so the service's origin-allowlist feature decides which origins it answers: setup adds the app URL to allowed-origins without replacing other origins and installs the feature when it is missing.",
       "evidence": [
         {
-          "resource": "repo://ulabase.setup.ts#L203-L230",
+          "resource": "repo://ulabase.setup.ts#L216-L243",
           "version": "repo-lines-v1:sha256:bfeba3a65edfaad0b38e054919500006f74ae7843096f4d0d90513d2aaf79d54:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE2YTMxOGEyMDBkNzc3ZjAyYTA2ZWRlY2RkYmJlNmUxZTA3MWYzZDEyYzE4ZTZmOGQzYWZhMjgxZWE3OTUxNmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgwNTk4MmU2NWY1N2U0NDY2NTBkZDA0YzE3NDE3MjUzYTU2MDFmMzljZDZlMzc4YTcwZjJhMTEzMjE2YjZlYTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU1ZTI2Y2Q5MjM2NmY2MGQ4ZWQ5MmQwMjM5ZjA3ZmVmNzRjYWMxNGFhNjlhZGRmOWMyY2MwZDExZWIwMGE0NjMifQ"
         }
       ]
@@ -259,6 +263,6 @@
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-11-05T15:27:02.972Z"
+    "at": "2026-11-29T16:14:14.919Z"
   }
 }

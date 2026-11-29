@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:6b669b799de9d7e79841bc7da82f9c7a4f38190eec63a6058f1409fca4619abd",
+  "pageVersion": "sha256:c55291f82f700e1381ae3cdb7ae45bfc1ce8c3974f0044d7733530acf001a0e4",
   "claims": [
     {
       "id": "claim_0aa6916d5d1142fc85112520bb07a1bb",
@@ -35,7 +35,7 @@
           "version": "repo-lines-v1:sha256:dc35076a3173bb1d2b33272830bf0c4a6f8dbdcc8aee9369209eb20014a05b71:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWMyMDY0MTJjMTk2MGRhZjk2Zjg1OTYzZGQ2NTA0MjgyM2E5NWI1ZTExNzVhYjk3Zjg4YmI2ZDNmMzBlZDRhMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2EzZTQ2Zjk0Mjc2YjZmNmY0ZWQxZjAyYWY3OGJlZjZhMmVlMWM0MzlkZDU1ODRiOTczOTQ4MzEzMjE0ZDJiNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTg4OTMwOGM0OTBjMzcwZjA1M2ZkZjU4NzgzZjdkZmUxNWQ0MjAxNDY5MTZlMzcyMGExODU4MjU3NGJmNDc3YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGQ5NjM2MDJkNGY2NGNkMDVkYmY1M2VhMTIzYjAyZmZmYzdmMmRjYjJhZWMxZjZmZmY4NjNjNGQ0OTQyYmE3YiJ9"
         },
         {
-          "resource": "repo://src/routes.ts#L20-L22",
+          "resource": "repo://src/routes.ts#L21-L23",
           "version": "repo-lines-v1:sha256:8067c6d30e838d423e6ba8946ede16e49a1bdf739bde22bab2f3e70eba4b12f5:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWVkNDhlNzVmOTgzYWJjZTVlZmRiMDg1ZWM1ZjFhNTkwNjM5NGY4N2JmMDE5MTdhNDVkZTlmZDZmOGU4MmFmNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmEyOTM1NzQ1YWI3YTc3ZjU2ZjllMDQ5NzdmODRiMjZhMjNiZGFmY2Q4NWJjNTQyZDcwODEzZmZlYWYwZDVhNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNThkOGI2MjE0ZjM3MGJhMjYzNGNhZTU4MTAxZGNhOTlhOTM3YTNiODg4NzU5MTFhYjRhYzQzZjI1ZmQxZmY2OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjRjNGMxZjUzN2ZjYTRkMjE3ZmYwODUxNzYxNGQwYTc1MGFhMDA4YWQ2NWJiMTJmZjgyYWRkNTczMTFhZDVhMCJ9"
         }
       ]
@@ -77,10 +77,60 @@
           "version": "repo-lines-v1:sha256:ca6c41afcb9940c95573369ac69d639b7a01cea1f39c6585363379e4e8c602ef:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTgzYmFjNzMwZjFkODJlNGYyYWMzMjNlODc4NGJiZGMyYzRiOWVhYzQ1ZDJjNjhlNWFhYzBhNjlmNTM4MzlmZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2EzZTQ2Zjk0Mjc2YjZmNmY0ZWQxZjAyYWY3OGJlZjZhMmVlMWM0MzlkZDU1ODRiOTczOTQ4MzEzMjE0ZDJiNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDE1MTdiMjBjZTllMjIxMjkyYzI5NTMyMDg4MThlYTZmMzRmMGJiZmE0ZDZhZWM0YjExMzJlM2JmNTc4N2VlZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGQ5NjM2MDJkNGY2NGNkMDVkYmY1M2VhMTIzYjAyZmZmYzdmMmRjYjJhZWMxZjZmZmY4NjNjNGQ0OTQyYmE3YiJ9"
         }
       ]
+    },
+    {
+      "id": "claim_2339f74b337944609d4b0e9b36f3a829",
+      "statement": "The service address is `environment.apiUrl`, which reads `VITE_API_URL` from Vite's mode-specific environment file (`.env.development` for `npm run dev`, `.env.production` for `npm run build`) and falls back to an empty string outside Vite; `npx ulabase setup` writes these files, and an empty or non-`https://` value fails `isValidApiBaseUrl` and triggers the ConfigPage fallback.",
+      "evidence": [
+        {
+          "resource": "repo://src/environments/environment.ts#L7-L12",
+          "version": "repo-lines-v1:sha256:c206bbaed32121da80bdbda62d064a2f90f6eaaeb9f3d8dae8ff4df4ecadbdfd:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTMyMzhkMTJiNGRkZmU5ODY2Yjc3YzRlNzhlZTc1YjhjZDNmOGVmYzYyNmIxMjZmZjQ3MzY5NTU0ZmVjY2U5OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmRkMGIwNzM2YTFhNTNkNmFjZWEwMTI0M2MxMTIxMWU4M2Y0YTM1N2U1ZTZkMTIxNDc0ZDU1ZmYxNTU3ZGQxOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDU1NzkxYmVhMTIxMzUyNmE1Nzk2Zjc3OTJmZjQ0NjNiNjY3MzdiNmU0OWU4ZDRiYzg5YjVkY2RiMjhkZjliYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzcyMmJjYTNjOGRiMjQ2NTAyOGY4YTRiODI3OTRmNjA0NThiZjMyNDI4NDNiYWQzN2YyODBjMzI5NjNhMWZmMCJ9"
+        },
+        {
+          "resource": "repo://src/main.ts#L36-L45",
+          "version": "repo-lines-v1:sha256:d268c7dd48ca440cb79c7c51388282cc374a4a639f424636236873458729522b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5MWM0YjllYzZkNTY0MzFiM2JkNDZjYjE3YTg5NTJjNGI1M2EwNjc2NzVjOTcwMjYyNjRkMzUyMTUwNzVmZDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyODQxNWM3NTIyYWZjOTJhYjBjZGUwMWRjM2RhZmNiNDhlMzAxMmEzZTNmMGExMTBkMzNjOTdkNWM1NzI2NjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2YzA3NGFkYTcyODEzZTIwM2Y4NjQwYjcyZmU1NWU0MTE3OThhNDE5MjVjODQ3M2VlYjE4YWU0YmQ1ZWJjNmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIwNWZjYTgwNWVhMjA4MWQwZTJkOTNlYjU3OWU2NzY2YWIxZGVlMWU2MWJiMDg3ZjFkNWJiN2UyNDY4NWFlN2MifQ"
+        },
+        {
+          "resource": "repo://ulabase.setup.ts#L81-L125",
+          "version": "repo-lines-v1:sha256:79635c376b460b11a81d6c4ce3250b2821014cc5a872c07b4dd9d9007bb77f9e:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwMDM3OWJiMWYzN2M2OTRhZWQ3OTQ1N2RiMGZiZGFmZTAwMmEwMzNkZmVhZDRkODU2YjI4YzQ4NGNkYzM3Y2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFiMGI5ODRiMDE1ZTliNGZjNGE0ZjkwZDU0NzUxMjhmODI1MGViYTI1MmRjODM0OTg2ZTU4OGIyMjhlMDA5YzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQzZjcyZWQ2MDkxZTEzYmNmNTUxYzNjODQ3NTI4YmEzMjI1YzJkNDk1MGQyYWM0OGZmYzUyNjdjMTcwNWUwZTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1a2339302e764a22bed08b4d3585c40e",
+      "statement": "`consumeFragmentToken()` also recognizes the `flow=signup` query flag by calling `setJustSignedUp(true)` and stripping the parameter from the URL; `Shell.vue` reads the one-shot flag to show a welcome banner and immediately clears it so it does not reappear on later navigations.",
+      "evidence": [
+        {
+          "resource": "repo://src/just-signed-up.ts#L1-L9",
+          "version": "repo-lines-v1:sha256:715d87aba0c654c526dadb8cb74cfd52eee85d29ff53bc3a192482edcc9d0448:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjcyOWRmMjg5Nzc0ZDVlNzMyOWY1MTJiZTU2MmQyN2RjYzlmODM0NmY3M2EyNDA3MWJlYWZlNzkyOWJlNTc2NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://src/main.ts#L23-L32",
+          "version": "repo-lines-v1:sha256:f500b14c427a7abf883c3ed198f2e1c043968d5ddf2fd1d61f4f93997dc4fdf3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExMDUxY2ZhZDBhMTM3ZGU4ZTgyMzYxMTAyMGM1MzBjYTdiNGEwMTZmMzhlZjM3NDcxNjYzZGVjZDk5NTkyYzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1ZTU1ZDk1NmU5MmUyODVkMTRmZjAwNjIyOGJhZGI0OTJjZTk1MzYxMTdkODAwMjI5OGI5ZTdmZDlhODJjMzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3ZDg2MzJlNTRlOTI5OGFiYjk1ODcyN2UyZDUxNDA4YWJhZjEzNjYwMzUzNzkxMDE0MGFiZjY1YjMwYWI2MTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY2YzA3NGFkYTcyODEzZTIwM2Y4NjQwYjcyZmU1NWU0MTE3OThhNDE5MjVjODQ3M2VlYjE4YWU0YmQ1ZWJjNmUifQ"
+        },
+        {
+          "resource": "repo://src/pages/shell/Shell.vue#L29-L31",
+          "version": "repo-lines-v1:sha256:e9308fdb2cf9a51996547ed8e7c6774ca52745cd582f93dacbe581c3ec46072d:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTk5ZWFiNTczZTUzNDY3OTU0NjRhODMxZmE2ZTM5ZjQ1ZTc4Y2Y1ZTZjYzkxZmViN2IzOWRjZTgwYTZhMzA5OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDlmMjBlMDdmNDVhZDc4ODNlNmYzOTlhNDJiYWU1YTFlOTI2MGQ3N2UxN2NjNjgyMTE0YjU2NDNlYTRlMTU5MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTNkZjgyZDYxNmMxY2I5OGUxYmRkZmY4OTVhYzUwNWQzOGVjYzUyYzIyOWM0MTdkZjI3MWY1MmE5NzUwZWJjZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_26e7e647de9b43c19c1007e206ebbded",
+      "statement": "The `/` route is registered twice: first as the unguarded public first page `Welcome`, then as the auth-guarded `Shell` which has no page of its own at `/`; a signed-in visitor on Welcome is redirected to `/home`, and the catch-all `/:pathMatch(.*)*` also renders Welcome so unknown URLs land on the public first page.",
+      "evidence": [
+        {
+          "resource": "repo://src/pages/welcome/Welcome.vue#L47-L50",
+          "version": "repo-lines-v1:sha256:a51c33726e49713e7355c38866096107de369ae290f651dc8d43b670e0c2df60:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDVmYjBjMWFlZjY2MmNmMWIyZmYzMTBiZWZhNDAwYzNjZmFlZDA4MDgzMjUwMWUxMzhkZjIwNGZlOTc1ZTg0MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjZmNWI0MGIxNTg0NTdkMTc4NjRmMjE3OTA3ODZkZDVhMmVjZGI2NGI2NmE2NTFmNzg4ZDRlMjVjZDMzMDNkMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGEyYzExNzUwN2U5N2M3MDhiMTkyMjRkMDhiYTU3Y2QzZDg5MmMyMjYzOTE2YWY3NmE2ZmZkNmI3NzAzMmY1OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGNjN2NkZTQ2NzBjNjdmNDgxMDk0YmJhMTkxNTdkMDljZDA0YzJkYjBmOTE1NjI4MGI2ZDNmY2RiMGEwMzEzZCJ9"
+        },
+        {
+          "resource": "repo://src/routes.ts#L43-L60",
+          "version": "repo-lines-v1:sha256:a67615d706609f29487086a268bf4cfafc9d0ec59ef7bd4d735e17ddf16d196a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhMTFlMDg5MDA4OGYzMThmZTMzMGFiOGE2MThlYjRlOTI5NmNhN2RkYzA4NDY0NzFmM2I2ZTVkZjc2MWI4N2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwMmQyYzBkNmRjNWU3NGQ5MmZhMTRiOTFkYmVhMjY0MDkwYmViMzVmZGI5MTg4ZDliMzQxMTgxZGNlOWY0Y2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE1N2MzMThiZTZjN2E3MzkwNmYwNThkMTFkMDYzOTNiOTE1ZjAxODIxYWI3ZTg2NTliOWY5NTllMDU0ZWNmZjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.7.2",
-    "at": "2026-10-19T08:33:44.961Z"
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-29T16:14:14.919Z"
   }
 }
