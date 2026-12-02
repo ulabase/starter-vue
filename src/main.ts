@@ -66,7 +66,11 @@ if (!apiConfigured) {
   // (logout, an expired or refused token), go to the login page now rather than at the next click.
   watch(rhAuth.store.user, (user, previous) => {
     if (user || !previous) return;
-    if (router.currentRoute.value.matched.some(r => r.meta.guard === 'auth')) void router.push('/auth/login');
+    if (!router.currentRoute.value.matched.some(r => r.meta.guard === 'auth')) return;
+    // a token that expired on its own says so on the login page, as the kit's own redirect does
+    void router.push(
+      rhAuth.store.sessionExpired.value ? { path: '/auth/login', query: { error: 'session_expired' } } : '/auth/login',
+    );
   });
 
   createApp(App).use(rhAuth).use(router).mount('#app');
