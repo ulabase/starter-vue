@@ -7,7 +7,7 @@
    ───────────────────────────────────────────────────────────────────────── */
 import { computed, onMounted, ref, watchEffect } from 'vue';
 import { RouterLink, useRouter } from 'vue-router';
-import { getToken, useAuth } from '@ulabase/kit-vue';
+import { getToken, useAuth, takeReturnUrl } from '@ulabase/kit-vue';
 import { environment } from '../../environments/environment';
 // the steps, the code block and the pitch come from the home, the logo from the frame
 import '../home/Home.css';
@@ -46,7 +46,8 @@ const canSignUp = emailRegistration || oauthLogin;
 // reads it
 const signedIn = computed(() => !!getToken() || (!auth.initializing.value && auth.isAuthenticated.value));
 watchEffect(() => {
-  if (signedIn.value) void router.replace('/home');
+  // back to the page the guard turned away, if any (a deep link), else the app
+  if (signedIn.value) void router.replace(takeReturnUrl() ?? '/home');
 });
 
 onMounted(() => {
