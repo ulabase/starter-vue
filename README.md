@@ -20,7 +20,7 @@ Signing up is free.
 
 ```bash
 npx ulabase login --new-token
-npx ulabase app new --name my-app --starter vue
+npx ulabase app new --name my-app --from starter-vue
 cd my-app
 npm run dev
 ```
